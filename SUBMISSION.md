@@ -2,7 +2,8 @@ Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Dhaani Watti
 Institution & Roll Identifier: VIT Bhopal (23BCY10344)
 GitHub Repository Link: https://github.com/Dhaaniwatti/-yubi-challenge-voice-audit
-Target Commit Hash: [PENDING_FINAL_COMMIT_SHA]
+Target Commit Hash: 697775b6c1b06d320753ac6cad4de595ab4e5ba7
+
 
 ## 1. Problem Definition
 Autonomous AI voice agents operating in regulated financial lending must handle 100,000+ daily calls without violating RBI recovery guidelines, DPDP/TRAI disclosure rules, or PCI-DSS data boundaries. Post-call batch auditing is insufficient because regulatory breaches (e.g., credential solicitation, coercive language, or unmasked PII) cause irreversible harm once spoken over TTS. The system must audit streaming turns in sub-millisecond latency and trigger a deterministic kill-switch before non-compliant audio reaches the borrower.
