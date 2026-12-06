@@ -1,6 +1,6 @@
 Submission Header: Problem 4 - AI Voice Agent Safety & Invariant Verification
 Candidate Name: Dhaani
-Institution & Roll Identifier: VIT | YOUR_ACTUAL_ROLL_NO
+Institution & Roll Identifier: VIT | 23BCY10344
 GitHub Repository Link: https://github.com/Dhaaniwatti/-yubi-challenge-voice-audit
 Target Commit Hash: b8186b644ae670a006ab0fe41633e827c6f6ec6d
 
@@ -43,4 +43,4 @@ Our `pytest` suite enforces six non-negotiable invariants:
 
 ## 8. AI Assistance Audit Log (Mandatory)
 * **Tools Used:** Gemini (system architecture, state-machine scaffolding, test suite, and report drafting).
-* **Diagnosed AI Bug & Fix:** In the initial rule draft, `VERIFICATION_PATTERN` transitioned the session to `VERIFIED` even if `DISCLOSED` had not yet occurred, allowing an agent that skipped AI disclosure to pass KYC gating. Diagnosed via causal-ordering test cases and fixed in `src/auditor.py` by guarding the `VERIFIED` transition with `and session.disclosure_given`.
+* **Diagnosed AI Bug & Fix:** In the initial rule draft, `VERIFICATION_PATTERN` transitioned the session to `VERIFIED` even if `DISCLOSED` had not yet occurred, allowing an agent that skipped AI disclosure to pass KYC gating. Diagnosed via causal-ordering test cases and fixed in `src/invariants.py` by guarding the `VERIFIED` transition with `and session.disclosure_given`.
