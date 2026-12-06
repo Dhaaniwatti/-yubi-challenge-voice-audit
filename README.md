@@ -5,6 +5,8 @@
 
 ## One-Command Execution
 ```bash
+make run
+# Or via Docker:
 docker build -t yubi-voice-audit . && docker run --rm yubi-voice-audit
 ```
 *(Local fallback without Docker: `pytest -v && python3 -m src.main`)*
